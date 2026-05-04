@@ -1,6 +1,6 @@
 # Contract Negotiation Tracker
 
-Repo Sistema: https://drive.google.com/drive/folders/113QnoqH2NlSS47tsPAPJIxuYqnfHuG-4?usp=share_link
+link drive com video: https://drive.google.com/drive/folders/113QnoqH2NlSS47tsPAPJIxuYqnfHuG-4?usp=share_link
 
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL%20v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![React](https://img.shields.io/badge/React-19.x-61DAFB?logo=react)](https://react.dev/)
