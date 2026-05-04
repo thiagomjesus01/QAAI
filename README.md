@@ -1,102 +1,110 @@
-# Negotiation Tracker
+# Contract Negotiation Tracker
+
+Repo Sistema: https://drive.google.com/drive/folders/113QnoqH2NlSS47tsPAPJIxuYqnfHuG-4?usp=share_link
 
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL%20v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![React](https://img.shields.io/badge/React-19.x-61DAFB?logo=react)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?logo=typescript)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Vite-7.x-646CFF?logo=vite)](https://vitejs.dev/)
 
-A contract negotiation tracking application designed for legal professionals, procurement teams, and business negotiators. 
-Manage clauses, track multi-round negotiations, compare text changes, and leverage negotiation playbooks—all in a refined, intuitive interface.
+Aplicação para **acompanhar negociações contratuais**, pensada para times jurídicos, compras/procurement e áreas de negócios.
+Gerencie cláusulas, acompanhe rodadas de negociação, compare alterações de texto e use playbooks de negociação — tudo em uma interface refinada e intuitiva.
+
+## 📌 Filosofia (como eu abordei este teste)
+
+Eu tratei o desafio como um cenário real de QA com **restrições de tempo**: o objetivo não foi “cobrir tudo”, e sim **tomar decisões sob incerteza** — priorizar por risco, documentar trade-offs e deixar explícito o que ficou de fora.
+
+Em outras palavras: **qualidade aqui é decisão**, não volume de casos.
 
 <p align="center">
   <img src="client/public/images/screenshot.png" alt="Negotiation Tracker Screenshot" width="800" />
 </p>
 
-**Disclaimer**
-This project is an early prototype built for demonstration and experimentation purposes only. It is not production-ready and comes with no security or compliance guarantees.
-Please use dummy or synthetic data only. Do not upload or process confidential, client, or regulated information. Use at your own discretion.
+**Aviso (Disclaimer)**
+Este projeto é um protótipo inicial, feito apenas para demonstração e experimentação. Não é “production-ready” e não traz garantias de segurança ou compliance.
+Use somente dados fictícios/sintéticos. Não faça upload nem processe informações confidenciais, de clientes ou reguladas. Use por sua conta e risco.
 
 ---
-Planning and problem framing mural whiteboard: https://app.mural.co/t/murally-org/m/murally-org/1768987490185/d60b486c9b5bbcf4e73d9657e83313238dda9b90
+Mural (planejamento e problem framing): https://app.mural.co/t/murally-org/m/murally-org/1768987490185/d60b486c9b5bbcf4e73d9657e83313238dda9b90
 
-## ✨ Key Features
+## ✨ Principais funcionalidades
 
-### 📋 Contract & Clause Management
-- **Multi-Contract Tracking**: Manage multiple contracts simultaneously with clear organization
-- **Clause-by-Clause Tracking**: Break down contracts into individual clauses for granular negotiation tracking
-- **3-Text Model**: Track three versions of each clause simultaneously:
-  - **Baseline Text**: The starting point (original contract or template)
-  - **Their Position**: The counterparty's current proposed text
-  - **Our Position**: Your current proposed text or response
-- **Inline Editing**: Edit clause details directly in the table without opening separate dialogs
-- **Custom Status Tracking**: Track clause status (No Changes, In Discussion, Agreed, Escalated, Blocked)
+### 📋 Gestão de contratos e cláusulas
+- **Múltiplos contratos**: gerencie vários contratos simultaneamente, com organização clara
+- **Cláusula a cláusula**: quebre contratos em itens individuais para acompanhamento granular
+- **Modelo de 3 textos**: acompanhe 3 versões de cada cláusula ao mesmo tempo:
+  - **Baseline**: ponto de partida (contrato original ou template)
+  - **Their Position**: texto proposto atual da contraparte
+  - **Our Position**: nossa posição/contraproposta atual
+- **Edição inline**: edite campos diretamente na tabela, sem abrir diálogos separados
+- **Status customizável**: acompanhe status (No Changes, In Discussion, Agreed, Escalated, Blocked)
 
-### 🔄 Multi-Round Negotiation Support
-- **Round Tracking**: Keep track of negotiation rounds as proposals go back and forth
-- **Version History**: Save snapshots of each negotiation round with labeled versions
-- **Party Attribution**: Track whether each version came from "us" or "them"
-- **Version Restore**: Roll back to previous versions when needed
+### 🔄 Suporte a múltiplas rodadas
+- **Rodadas (rounds)**: acompanhe o vai-e-vem de propostas
+- **Histórico de versões**: salve “snapshots” por rodada com labels
+- **Atribuição por parte**: marque se cada versão veio de “us” ou “them”
+- **Restore**: volte para versões anteriores quando necessário
 
-### 📊 Visual Comparison & Diff
-- **Side-by-Side Comparison**: Compare any two texts (Baseline ↔ Theirs, Theirs ↔ Ours, Baseline ↔ Ours)
-- **Track Changes View**: See additions, deletions, and changes with Word-like formatting
-- **Diff Statistics**: Instantly see how many words were added, removed, or changed
-- **Full-Screen Mode**: Expand comparisons for detailed review
+### 📊 Comparação visual e diff
+- **Side-by-side**: compare quaisquer 2 textos (Baseline ↔ Theirs, Theirs ↔ Ours, Baseline ↔ Ours)
+- **Track changes**: veja adições/remoções/alterações com formatação estilo Word
+- **Estatísticas**: contagem de palavras adicionadas/removidas/alteradas
+- **Tela cheia**: expanda a comparação para revisão detalhada
 
-### 📖 Negotiation Playbook
-- **Pre-defined Positions**: Create standard negotiation positions for common clause types
-- **Fallback Strategies**: Document fallback positions and red lines for each topic
-- **Common Objections**: Track typical counterparty objections and prepared responses
-- **Clause Linking**: Link playbook topics to specific clause types for quick reference
-- **Searchable Library**: Quickly find relevant guidance during negotiations
+### 📖 Playbook de negociação
+- **Posições pré-definidas**: crie posições padrão para tipos comuns de cláusula
+- **Fallbacks e red lines**: documente alternativas e limites por tópico
+- **Objeções comuns**: registre objeções típicas e respostas preparadas
+- **Link com cláusulas**: associe tópicos do playbook a tipos de cláusula
+- **Biblioteca pesquisável**: encontre guidance rapidamente durante a negociação
 
-### 📄 Template Management
-- **Contract Templates**: Create reusable templates with pre-defined clauses
-- **Import from Documents**: Import templates from DOCX, PDF, or TXT files
-- **Smart Parsing**: Automatic clause detection and structure extraction
-- **Template-Based Contracts**: Start new negotiations from existing templates
+### 📄 Templates
+- **Templates de contrato**: crie templates reutilizáveis com cláusulas pré-definidas
+- **Importação**: importe templates de DOCX, PDF ou TXT
+- **Parsing inteligente**: detecção automática de cláusulas e extração de estrutura
+- **Contratos a partir de template**: inicie negociações novas usando templates
 
-### 📈 Dashboard & Analytics
-- **Status Overview**: Visual dashboard showing clause status distribution
-- **Completion Tracking**: Monitor negotiation progress with completion rates
-- **Priority Distribution**: See clause distribution by priority level
-- **Quick Filters**: Click dashboard cards to filter clauses by status
+### 📈 Dashboard e analytics
+- **Visão de status**: dashboard visual com distribuição de status
+- **Progresso**: acompanhamento por taxa de conclusão
+- **Distribuição por prioridade**: visão por nível de prioridade
+- **Filtros rápidos**: clique nos cards para filtrar por status
 
-### 📅 Timeline & History
-- **Negotiation Timeline**: Track key events in the negotiation lifecycle
-- **Event Types**: Record meetings, document exchanges, escalations, and agreements
-- **Notes & Context**: Add detailed notes to timeline events
-- **Visual Timeline**: Horizontal timeline visualization of negotiation history
+### 📅 Timeline e histórico
+- **Linha do tempo da negociação**: acompanhe eventos-chave do ciclo
+- **Tipos de evento**: reuniões, trocas de documento, escalations e acordos
+- **Notas e contexto**: adicione notas detalhadas aos eventos
+- **Timeline visual**: visualização horizontal do histórico
 
-### 🎯 Smart Filtering & Organization
-- **Multi-Filter Support**: Filter by status, priority, owner, impact category, and risk level
-- **Full-Text Search**: Search across clause numbers, issues, and text content
-- **Custom Columns**: Configure which columns to display and in what order
-- **Sortable Columns**: Click column headers to sort by any field
+### 🎯 Filtros e organização
+- **Multi-filtros**: filtre por status, prioridade, owner, impact category e risk level
+- **Busca full-text**: pesquise por números de cláusula, issues e conteúdo textual
+- **Colunas customizáveis**: configure quais colunas exibir e em que ordem
+- **Ordenação**: clique nos cabeçalhos para ordenar por qualquer campo
 
-### 🌓 User Experience
-- **Light & Dark Mode**: Switch between light and dark themes
-- **Keyboard Shortcuts**: Use `Ctrl+N` (new clause), `Escape` (close dialogs), and more
-- **Responsive Design**: Works on desktop and tablet devices
-- **Guided Onboarding**: Welcome tour for new users
-- **Contextual Help**: Help widget with quick tips and keyboard shortcuts
+### 🌓 Experiência do usuário
+- **Light & dark mode**: alternância entre temas claro e escuro
+- **Atalhos**: use `Ctrl+N` (nova cláusula), `Escape` (fechar diálogos) e outros
+- **Responsivo**: funciona em desktop e tablet
+- **Onboarding guiado**: tour de boas-vindas
+- **Ajuda contextual**: widget com dicas e atalhos
 
-### 📥 Import & Export
-- **CSV Import**: Import clauses from CSV files
-- **CSV Export**: Export contract data to CSV for spreadsheets
-- **JSON Export**: Full contract export to JSON format
-- **Document Import**: Parse clauses from DOCX
+### 📥 Importação e exportação
+- **Importar CSV**: importe cláusulas de arquivos CSV
+- **Exportar CSV**: exporte dados do contrato para planilhas
+- **Exportar JSON**: export completo do contrato em JSON
+- **Importar documento**: parsing de cláusulas via DOCX
 
 ---
 
-## 🚀 Getting Started
+## 🚀 Começando
 
-### Prerequisites
+### Pré-requisitos
 
 - **Node.js** 18.x or higher
-- **pnpm** package manager (recommended) or npm
+- **pnpm** (recomendado) ou npm
 
-### Installation
+### Instalação
 
 1. **Clone the repository**
    ```bash
@@ -114,19 +122,19 @@ Planning and problem framing mural whiteboard: https://app.mural.co/t/murally-or
    pnpm dev
    ```
 
-4. **Open the app**
+4. **Abra o app**
    
-   Navigate to `http://localhost:3000` in your browser
+   Acesse `http://localhost:3000` no navegador
 
-### Building for Production
+### Build de produção
 
 ```bash
 pnpm build
 ```
 
-The production build will be output to the `dist/` directory.
+O build de produção será gerado em `dist/`.
 
-### Running in Production
+### Rodando em produção
 
 ```bash
 pnpm start
@@ -134,75 +142,75 @@ pnpm start
 
 ---
 
-## 📖 How to Use
+## 📖 Como usar
 
-### Creating Your First Contract
+### Criando seu primeiro contrato
 
-1. **Click "Create Contract"** from the empty state or use the dropdown in the header
-2. **Fill in contract details**:
-   - **Name**: A descriptive name for the contract
-   - **Counterparty**: The other party in the negotiation
-   - **Description**: Brief context about the contract
-   - **Paper Source**: Select "Our Paper" if starting from your template, or "Counterparty's Paper" if reviewing their document
+1. **Clique em “Create Contract”** no estado vazio ou use o dropdown do header
+2. **Preencha os dados do contrato**:
+   - **Name**: nome descritivo do contrato
+   - **Counterparty**: contraparte na negociação
+   - **Description**: breve contexto do contrato
+   - **Paper Source**: selecione “Our Paper” (partindo do seu template) ou “Their Paper” (revisando documento da contraparte)
 
-### Adding Clauses
+### Adicionando cláusulas
 
-1. **Click "Add Clause"** button above the clause table
-2. **Fill in clause details**:
-   - **Clause Number**: Reference number (e.g., "1.1", "2.3a")
-   - **Topic**: The clause category (e.g., "Liability", "Payment Terms")
-   - **Issue**: What's being negotiated
-   - **Baseline Text**: The starting point text
-   - **Their Position**: Counterparty's proposed changes
-   - **Our Position**: Your proposed response
-3. **Set metadata**: Status, priority, owner, risk level, and impact category
+1. **Clique em “Add Clause”** acima da tabela
+2. **Preencha os dados da cláusula**:
+   - **Clause Number**: número de referência (ex.: “1.1”, “2.3a”)
+   - **Topic**: categoria (ex.: “Liability”, “Payment Terms”)
+   - **Issue**: o que está sendo negociado
+   - **Baseline Text**: texto base/ponto de partida
+   - **Their Position**: mudanças propostas pela contraparte
+   - **Our Position**: nossa posição/resposta
+3. **Defina metadados**: status, prioridade, owner, risk level e impact category
 
-### Using the 3-Text Comparison
+### Usando a comparação (3 textos)
 
-1. **Click the compare icon** (↔) on any clause row
-2. **Select comparison pair**:
-   - **Baseline ↔ Theirs**: See what the counterparty changed
-   - **Theirs ↔ Ours**: See where you disagree
-   - **Baseline ↔ Ours**: See total deviation from the original
-3. **Toggle view modes**: Switch between inline diff and side-by-side comparison
+1. **Clique no ícone de comparação** (↔) em uma linha de cláusula
+2. **Selecione o par de comparação**:
+   - **Baseline ↔ Theirs**: mudanças feitas pela contraparte
+   - **Theirs ↔ Ours**: divergências entre proposta e nossa resposta
+   - **Baseline ↔ Ours**: desvio total em relação ao original
+3. **Alterne o modo de visualização**: diff inline vs side-by-side
 
-### Managing Negotiation Rounds
+### Gerenciando rounds de negociação
 
-1. **Open the comparison modal** for a clause
-2. **Go to "Version History" tab**
-3. **Save a version** with a label (e.g., "Round 2 - Their Markup")
-4. **Track party attribution**: Mark versions as "Our Counter" or "Their Proposal"
-5. **Restore versions**: Roll back to any previous version if needed
+1. **Abra o modal de comparação** da cláusula
+2. **Vá para a aba “Version History”**
+3. **Salve uma versão** com um label (ex.: “Round 2 - Their Markup”)
+4. **Marque a atribuição**: “Our Counter” ou “Their Proposal”
+5. **Restaure versões** quando precisar
 
-### Using the Playbook
+### Usando o playbook
 
-1. **Expand the Playbook panel** on the home page
-2. **Browse topics** by category or use the search
-3. **View positions**: See standard positions, fallbacks, and common objections
-4. **Link to clauses**: Open playbook guidance directly from a clause's context menu
+1. **Expanda o painel de Playbook** na home
+2. **Navegue por categorias** ou use a busca
+3. **Veja posições**: posições padrão, fallbacks e objeções comuns
+4. **Abra guidance via cláusula**: acesse o playbook pelo menu de contexto da cláusula
 
-### Working with Templates
+### Trabalhando com templates
 
-1. **Click your avatar** → **"Templates"** from the header
-2. **Create a new template** manually or import from a document
-3. **Add template clauses** with standard positions and guidance
-4. **Use templates**: When creating a new contract, choose to start from a template
+1. **Clique no seu avatar** → **“Templates”** no header
+2. **Crie um template** manualmente ou importe de um documento
+3. **Adicione cláusulas** com posições padrão e guidance
+4. **Use templates** ao criar novos contratos
 
-### Tracking Timeline Events
+### Registrando eventos na timeline
 
-1. **Expand the Timeline section** on the contract page
-2. **Add events**: Click the "+" button to log meetings, document exchanges, etc.
-3. **Add notes**: Include detailed context for each event
-4. **Review history**: Click events to view or edit details
+1. **Expanda a seção Timeline** na página do contrato
+2. **Adicione eventos** (botão “+”) para registrar reuniões, trocas de documento etc.
+3. **Adicione notas** com contexto detalhado
+4. **Revise o histórico** clicando nos eventos para ver/editar
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Stack
 
 - **Frontend**: React 19, TypeScript, Vite
 - **Styling**: Tailwind CSS, Radix UI primitives
 - **State Management**: React Context + custom hooks
-- **Storage**: LocalStorage (client-side persistence)
+- **Storage**: localStorage (persistência no client)
 - **Document Parsing**: JSZip (DOCX), PDF.js (PDF)
 - **Charts**: Recharts
 - **Animations**: Framer Motion
@@ -210,7 +218,7 @@ pnpm start
 
 ---
 
-## 📁 Project Structure
+## 📁 Estrutura do projeto
 
 ```
 negotiation-tracker/
@@ -233,76 +241,139 @@ negotiation-tracker/
 
 ---
 
-## 🔧 Configuration
+## 🔧 Configuração
 
-### Environment Variables
+### Variáveis de ambiente
 
-No environment variables are required for basic usage. The app uses browser localStorage for persistence.
+Não há variáveis de ambiente necessárias para o uso básico. O app usa `localStorage` do navegador para persistência.
 
-### Customizing Impact Categories
+### Personalizando Impact Categories
 
-Impact categories can be customized in the Settings modal:
-1. Click your avatar → Settings
-2. Navigate to "Impact Categories"
-3. Add, edit, or remove categories and subcategories
+As impact categories podem ser personalizadas no modal de Settings:
+1. Clique no avatar → Settings
+2. Vá em “Impact Categories”
+3. Adicione, edite ou remova categorias e subcategorias
 
-### Customizing Owners
+### Personalizando Owners
 
-Team members (owners) can be added dynamically when creating or editing clauses, or managed in Settings.
+Os owners podem ser adicionados dinamicamente ao criar/editar cláusulas, ou gerenciados em Settings.
 
 ---
 
-## 📊 Data Persistence
+## 📊 Persistência de dados
 
-All data is stored locally in the browser using localStorage:
+Todos os dados ficam armazenados localmente no navegador via `localStorage`:
 - **Contracts & Clauses**: `negotiation-tracker-contracts`
 - **Templates**: `negotiation-tracker-templates`
 - **Playbook Topics**: `negotiation-tracker-playbook`
 - **Column Configuration**: `negotiation-tracker-columns`
 - **Impact Categories**: `negotiation-tracker-impact-categories`
 
-To export your data for backup, use the Export feature in the contract dropdown menu.
+Para exportar os dados (backup), use a opção **Export** no dropdown do contrato.
 
 ---
 
-## 🤝 Contributing
+## 🤝 Contribuindo
 
-We welcome feedback, bug reports, and feature discussions! Please see our [Contributing Guidelines](CONTRIBUTING.md) for details.
+Feedback, bug reports e discussões de features são bem-vindos. Veja o guia em [CONTRIBUTING.md](CONTRIBUTING.md).
 
-**Note:** Pull requests are currently not being accepted. See CONTRIBUTING.md for more information.
+**Nota:** no momento, pull requests não estão sendo aceitos. Veja `CONTRIBUTING.md`.
 
 ---
 
-## 📄 License
+## 📄 Licença
 
-This project is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)**.
+Este projeto é licenciado sob a **GNU Affero General Public License v3.0 (AGPL-3.0)**.
 
-This means:
+Isso significa:
 - ✅ You can use, modify, and distribute this software
 - ✅ You can use it for commercial purposes
 - ✅ You can fork and create derivative works
 - ⚠️ **If you modify this software and run it as a network service (SaaS), you must release your source code under AGPL-3.0**
 - ⚠️ All derivative works must also be licensed under AGPL-3.0
 
-See the [LICENSE](LICENSE) file for the full license text.
+Veja [LICENSE](LICENSE) para o texto completo.
 
 ---
 
-## 👤 Author
+## 👤 Autor
 
 © 2026 Gianni Carfi Pavia. All rights reserved.
 
 ---
 
-## 💼 Commercial Licensing
+## 💼 Licenciamento comercial
 
-For commercial licensing inquiries or enterprise deployments, please contact the author.
+Para licenciamento comercial ou uso enterprise, contate o autor.
 
 ---
 
-## 🙏 Acknowledgments
+## 🙏 Agradecimentos
 
 - [shadcn/ui](https://ui.shadcn.com/) for the beautiful UI components
 - [Radix UI](https://www.radix-ui.com/) for accessible primitives
 - [Lucide](https://lucide.dev/) for the icon set
 - [Tailwind CSS](https://tailwindcss.com/) for utility-first styling
+
+---
+
+## Entregáveis do Teste Técnico (QA Sênior)
+
+### Vídeo (link)
+- **Google Drive (pasta com o vídeo e materiais)**: [QA AI — pasta no Drive](https://drive.google.com/drive/folders/113QnoqH2NlSS47tsPAPJIxuYqnfHuG-4?usp=share_link)
+
+## 🧠 Decisões de QA (raciocínio)
+
+### Priorização (por risco)
+Eu priorizei o que **quebra valor** mais rápido para o usuário em um app sem backend:
+- **Persistência** (tudo depende de `localStorage`)
+- **Fluxos core**: criar contrato → adicionar/editar cláusulas → revisar e manter histórico
+
+Por quê:
+- Se a persistência falha, o usuário perde trabalho.
+- Se criação/edição falha, o produto não cumpre a proposta.
+
+### O que eu escolhi NÃO testar (por tempo/escopo)
+- Parsing pesado (PDF/DOCX) e qualidade de extração de cláusulas (alto custo de automação em 1h)
+- Cobertura completa de todas as combinações de filtros/colunas (alto volume, risco moderado)
+- Cenários “long tail” de UI (microinterações, responsividade em múltiplos devices)
+
+### Trade-offs explícitos
+- Preferi **E2E smoke** (3 testes) para validar fluxo real e persistência, ao invés de tentar cobertura E2E ampla.
+- Usei **unit/component** para regras críticas e mais determinísticas (ex.: `useContracts` + `localStorage`).
+- Mantive asserts resistentes a flakiness (IDs usam `Date.now` → validar presença/comportamento, não IDs exatos).
+
+### Como usei IA (AI-first) com criticidade
+- IA foi usada para acelerar o rascunho de cenários/estrutura e checklist.
+- Tudo foi validado no **código** e/ou **app rodando**.
+- Exemplos de prompts, decisões aceitas/rejeitadas e limitações: `QA/AI_USAGE.md`.
+
+### Bugs e evidências
+- Bugs encontrados e reportados (com impacto e hipótese de causa): `QA/BUGS.md`.
+- Evidências objetivas (logs/snippets): `QA/evidence/` (ex.: `QA/evidence/bug-001-vite-dev-output.log`)
+
+### Artefatos de QA (documentação e plano)
+Pasta `QA/`:
+- `QA/SISTEMA.md`: documentação do sistema (stack, módulos, persistência, riscos)
+- `QA/FLUXOS.md`: mapeamento de fluxos principais + variações
+- `QA/ESTRATEGIA_TESTES.md`: estratégia/pirâmide e escopo mínimo de automação
+- `QA/AI_USAGE.md`: evidências de uso de IA (prompts, o que foi aceito/rejeitado)
+- `QA/BUGS.md`: bugs encontrados com severidade/impacto
+
+### Testes automatizados
+Foi adicionada uma suíte inicial de **unit tests** com Vitest + Testing Library.
+
+Comandos:
+- `pnpm test`: roda vitest em modo watch
+- `pnpm test:run`: roda vitest em modo CI (uma vez)
+
+### E2E (Playwright)
+Camada smoke E2E em `e2e/` (criar contrato, adicionar cláusula, persistência após reload).
+
+Comandos:
+- `pnpm e2e`: roda Playwright
+- `pnpm e2e:ui`: abre UI runner
+- `pnpm e2e:report`: abre report HTML
+
+Nota: na primeira vez, instale os browsers do Playwright com `pnpm exec playwright install`.
+

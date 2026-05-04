@@ -1,0 +1,14 @@
+
+> negotiation-tracker@1.0.0 dev /Users/thiagojesus/Desafio/Contract-Negotiation-Tracker
+> vite --host -- --port 3001 --strictPort
+
+Port 3000 is in use, trying another one...
+
+  VITE v7.1.9  ready in 342 ms
+
+  ➜  Local:   http://localhost:3001/
+  ➜  Network: http://192.168.1.10:3001/
+(!) %VITE_ANALYTICS_ENDPOINT% is not defined in env variables found in /index.html. Is the variable mistyped?
+(!) %VITE_ANALYTICS_WEBSITE_ID% is not defined in env variables found in /index.html. Is the variable mistyped?
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+ ELIFECYCLE  Command failed with exit code 143.

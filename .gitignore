@@ -31,11 +31,20 @@ logs
 npm-debug.log*
 pnpm-debug.log*
 
+# Evidências de QA (exceção: manter logs versionados nesta pasta)
+!QA/evidence/
+!QA/evidence/*.log
+
 # Cache
 .cache
 .parcel-cache
 .eslintcache
 *.tsbuildinfo
+
+# Playwright (artefatos locais de execução)
+playwright-report/
+test-results/
+blob-report/
 
 # Demo documents
 Docs/AI_Addendum_demo*.docx
