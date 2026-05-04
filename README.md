@@ -319,6 +319,9 @@ Para licenciamento comercial ou uso enterprise, contate o autor.
 
 ## Entregáveis do Teste Técnico (QA Sênior)
 
+### Repositório (código e artefatos)
+- **GitHub (entrega do desafio)**: [https://github.com/thiagomjesus01/QAAI](https://github.com/thiagomjesus01/QAAI)
+
 ### Vídeo (link)
 - **Google Drive (pasta com o vídeo e materiais)**: [QA AI — pasta no Drive](https://drive.google.com/drive/folders/113QnoqH2NlSS47tsPAPJIxuYqnfHuG-4?usp=share_link)
 
